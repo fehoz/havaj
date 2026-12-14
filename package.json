@@ -1,0 +1,5 @@
+{
+  "name": "havaj",
+  "version": "0.1.0",
+  "description": "havaj: compact cron utility for quiet hours (typescript)"
+}
